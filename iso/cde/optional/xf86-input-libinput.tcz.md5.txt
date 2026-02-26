@@ -1,0 +1,1 @@
+bd7e2f6e5b941f6e183f39e9368f02ab  xf86-input-libinput.tcz

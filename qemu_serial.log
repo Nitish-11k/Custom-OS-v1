@@ -1,0 +1,176 @@
+init started: BusyBox v1.36.1 (2024-01-28 10:23:59 UTC)
+mount: mounting sysfs on /sys failed: Device or resource busy
+[1;32mBooting [1;33mCore 15.0 [0;39m
+[1;32mRunning Linux Kernel [1;33m6.6.8-tinycore64[1;32m.[0;39m
+[1;34mChecking boot options...[0;39m[1;32m Done.[0;39m
+[1;34mStarting udev daemon for hotplug support...[0;39m/[1;32m Done.[0;39m
+[1;34mScanning hard disk partitions to create [1;33m/etc/fstab [0;39m
+[1;32mSetting Language to [1;35mC[1;32m Done.[0;39m
+[1;32mPossible swap partition(s) enabled.[0;39m
+[1;34mLoading extensions...[0;39m/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-udevd[89]: IMPORT{builtin}: 'hwdb fb:$attr{modalias}' unknown /etc/udev/rules.d/71-seat.rules:31
+
+\|udevd[89]: IMPORT{builtin}: 'hwdb --subsystem=input '--lookup-prefix=libwacom:name:$attr{name}:'' unknown /etc/udev/rules.d/65-libwacom.rules:18
+
+udevd[89]: IMPORT{builtin}: 'hwdb fb:$attr{modalias}' unknown /etc/udev/rules.d/71-seat.rules:31
+
+/-udevd[89]: IMPORT{builtin}: 'hwdb --subsystem=input '--lookup-prefix=libwacom:name:$attr{name}:'' unknown /etc/udev/rules.d/65-libwacom.rules:18
+
+udevd[89]: IMPORT{builtin}: 'hwdb fb:$attr{modalias}' unknown /etc/udev/rules.d/71-seat.rules:31
+
+\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-udevd[89]: IMPORT{builtin}: 'hwdb --subsystem=input '--lookup-prefix=libwacom:name:$attr{name}:'' unknown /etc/udev/rules.d/65-libwacom.rules:18
+
+udevd[89]: IMPORT{builtin}: 'hwdb fb:$attr{modalias}' unknown /etc/udev/rules.d/71-seat.rules:31
+
+\udevd[89]: IMPORT{builtin}: 'hwdb --subsystem=input '--lookup-prefix=libwacom:name:$attr{name}:'' unknown /etc/udev/rules.d/65-libwacom.rules:18
+
+udevd[89]: IMPORT{builtin}: 'hwdb fb:$attr{modalias}' unknown /etc/udev/rules.d/71-seat.rules:31
+
+udevd[89]: IMPORT{builtin}: 'hwdb --subsystem=input '--lookup-prefix=libwacom:name:$attr{name}:'' unknown /etc/udev/rules.d/65-libwacom.rules:18
+
+udevd[89]: IMPORT{builtin}: 'hwdb fb:$attr{modalias}' unknown /etc/udev/rules.d/71-seat.rules:31
+
+udevd[89]: IMPORT{builtin}: 'hwdb --subsystem=input '--lookup-prefix=libwacom:name:$attr{name}:'' unknown /etc/udev/rules.d/65-libwacom.rules:18
+
+udevd[89]: IMPORT{builtin}: 'hwdb fb:$attr{modalias}' unknown /etc/udev/rules.d/71-seat.rules:31
+
+|udevd[89]: IMPORT{builtin}: 'hwdb --subsystem=input '--lookup-prefix=libwacom:name:$attr{name}:'' unknown /etc/udev/rules.d/65-libwacom.rules:18
+
+udevd[89]: IMPORT{builtin}: 'hwdb fb:$attr{modalias}' unknown /etc/udev/rules.d/71-seat.rules:31
+
+/[1;32m Done.[0;39m
+[1;32mSetting keymap to [1;35mus[1;32m Done.[0;39m
+[1;32mSkipping DHCP broadcast/network detection as requested on boot commandline.[0;39m
+[1;32mSetting hostname to [1;35mbox[0;39m [1;32mDone.[0;39m
+starting dbus daemon...
+[SYSTEM] rcS FINISHED. Starting X...
+Starting X
+Ending splash...
+[SYSTEM] Starting Tauri Dashboard with D-Bus...
+[DEBUG] Libraries in /usr/local/lib:
+[1;36m/usr/local/lib/libgdk-3.so[m            [1;36m/usr/local/lib/libgdk-3.so.0.2407.32[m
+[1;36m/usr/local/lib/libgdk-3.so.0[m
+	linux-vdso.so.1 (0x00007ffc64fde000)
+	libgdk-3.so.0 => /usr/local/lib/libgdk-3.so.0 (0x00007fb7c45a1000)
+	libgdk_pixbuf-2.0.so.0 => /usr/local/lib/libgdk_pixbuf-2.0.so.0 (0x00007fb7c457a000)
+	libcairo.so.2 => /usr/local/lib/libcairo.so.2 (0x00007fb7c44a7000)
+	libgobject-2.0.so.0 => /usr/local/lib/libgobject-2.0.so.0 (0x00007fb7c4456000)
+	libglib-2.0.so.0 => /usr/local/lib/libglib-2.0.so.0 (0x00007fb7c433b000)
+	libwebkit2gtk-4.1.so.0 => /usr/local/lib/libwebkit2gtk-4.1.so.0 (0x00007fb7c102e000)
+	libgtk-3.so.0 => /usr/local/lib/libgtk-3.so.0 (0x00007fb7c0920000)
+	libsoup-3.0.so.0 => /usr/local/lib/libsoup-3.0.so.0 (0x00007fb7c089c000)
+	libgio-2.0.so.0 => /usr/local/lib/libgio-2.0.so.0 (0x00007fb7c0702000)
+	libjavascriptcoregtk-4.1.so.0 => /usr/local/lib/libjavascriptcoregtk-4.1.so.0 (0x00007fb7bf360000)
+	libgcc_s.so.1 => /usr/lib/libgcc_s.so.1 (0x00007fb7bf33b000)
+	libm.so.6 => /lib/libm.so.6 (0x00007fb7bf277000)
+	libc.so.6 => /lib/libc.so.6 (0x00007fb7bf082000)
+	/lib64/ld-linux-x86-64.so.2 => /lib/ld-linux-x86-64.so.2 (0x00007fb7c4d6a000)
+	libpango-1.0.so.0 => /usr/local/lib/libpango-1.0.so.0 (0x00007fb7bf028000)
+	libfribidi.so.0 => /usr/local/lib/libfribidi.so.0 (0x00007fb7bf00a000)
+	libcairo-gobject.so.2 => /usr/local/lib/libcairo-gobject.so.2 (0x00007fb7bf000000)
+	libepoxy.so.0 => /usr/local/lib/libepoxy.so.0 (0x00007fb7beee8000)
+	libfontconfig.so.1 => /usr/local/lib/libfontconfig.so.1 (0x00007fb7beeaa000)
+	libpangocairo-1.0.so.0 => /usr/local/lib/libpangocairo-1.0.so.0 (0x00007fb7bee99000)
+	libxkbcommon.so.0 => /usr/local/lib/libxkbcommon.so.0 (0x00007fb7bee59000)
+	libwayland-client.so.0 => /usr/local/lib/libwayland-client.so.0 (0x00007fb7bee48000)
+	libwayland-cursor.so.0 => /usr/local/lib/libwayland-cursor.so.0 (0x00007fb7bee3e000)
+	libwayland-egl.so.1 => /usr/local/lib/libwayland-egl.so.1 (0x00007fb7bee39000)
+	libX11.so.6 => /usr/local/lib/libX11.so.6 (0x00007fb7bed17000)
+	libXi.so.6 => /usr/local/lib/libXi.so.6 (0x00007fb7bed04000)
+	libXext.so.6 => /usr/local/lib/libXext.so.6 (0x00007fb7becf2000)
+	libXcursor.so.1 => /usr/local/lib/libXcursor.so.1 (0x00007fb7bece7000)
+	libXdamage.so.1 => /usr/local/lib/libXdamage.so.1 (0x00007fb7bece2000)
+	libXfixes.so.3 => /usr/local/lib/libXfixes.so.3 (0x00007fb7becda000)
+	libXcomposite.so.1 => /usr/local/lib/libXcomposite.so.1 (0x00007fb7becd5000)
+	libXrandr.so.2 => /usr/local/lib/libXrandr.so.2 (0x00007fb7becc8000)
+	libXinerama.so.1 => /usr/local/lib/libXinerama.so.1 (0x00007fb7becc3000)
+	libgmodule-2.0.so.0 => /usr/local/lib/libgmodule-2.0.so.0 (0x00007fb7becbd000)
+	libpng16.so.16 => /usr/local/lib/libpng16.so.16 (0x00007fb7bec8f000)
+	libjpeg.so.62 => /usr/local/lib/libjpeg.so.62 (0x00007fb7bec19000)
+	libz.so.1 => /usr/lib/libz.so.1 (0x00007fb7bec01000)
+	libfreetype.so.6 => /usr/local/lib/libfreetype.so.6 (0x00007fb7beb60000)
+	libxcb.so.1 => /usr/local/lib/libxcb.so.1 (0x00007fb7beb3a000)
+	libxcb-render.so.0 => /usr/local/lib/libxcb-render.so.0 (0x00007fb7beb2b000)
+	libX11-xcb.so.1 => /usr/local/lib/libX11-xcb.so.1 (0x00007fb7beb26000)
+	libxcb-shm.so.0 => /usr/local/lib/libxcb-shm.so.0 (0x00007fb7beb21000)
+	libpixman-1.so.0 => /usr/local/lib/libpixman-1.so.0 (0x00007fb7bea8b000)
+	libffi.so.7 => /usr/local/lib/libffi.so.7 (0x00007fb7bea82000)
+	libpcre2-8.so.0 => /usr/local/lib/libpcre2-8.so.0 (0x00007fb7bea07000)
+	libwpe-1.0.so.1 => /usr/local/lib/libwpe-1.0.so.1 (0x00007fb7be9fc000)
+	libWPEBackend-fdo-1.0.so.1 => /usr/local/lib/libWPEBackend-fdo-1.0.so.1 (0x00007fb7be9e9000)
+	libatomic.so.1 => /usr/local/lib/libatomic.so.1 (0x00007fb7be9db000)
+	libicudata.so.74 => /usr/local/lib/libicudata.so.74 (0x00007fb7bcc79000)
+	libicui18n.so.74 => /usr/local/lib/libicui18n.so.74 (0x00007fb7bc9f3000)
+	libicuuc.so.74 => /usr/local/lib/libicuuc.so.74 (0x00007fb7bc841000)
+	libharfbuzz.so.0 => /usr/local/lib/libharfbuzz.so.0 (0x00007fb7bc78c000)
+	libatk-1.0.so.0 => /usr/local/lib/libatk-1.0.so.0 (0x00007fb7bc766000)
+	libxml2.so.2 => /usr/local/lib/libxml2.so.2 (0x00007fb7bc63b000)
+	libsqlite3.so.0 => /usr/local/lib/libsqlite3.so.0 (0x00007fb7bc537000)
+	libxslt.so.1 => /usr/local/lib/libxslt.so.1 (0x00007fb7bc200000)
+	libdl.so.2 => /lib/libdl.so.2 (0x00007fb7bc532000)
+	liblcms2.so.2 => /usr/local/lib/liblcms2.so.2 (0x00007fb7bc4dd000)
+	libharfbuzz-icu.so.0 => /usr/local/lib/libharfbuzz-icu.so.0 (0x00007fb7bc4d8000)
+	libgcrypt.so.20 => /usr/local/lib/libgcrypt.so.20 (0x00007fb7bc0d8000)
+	libgpg-error.so.0 => /usr/local/lib/libgpg-error.so.0 (0x00007fb7bc4b9000)
+	libgstallocators-1.0.so.0 => /usr/local/lib/libgstallocators-1.0.so.0 (0x00007fb7bc4b3000)
+	libgstapp-1.0.so.0 => /usr/local/lib/libgstapp-1.0.so.0 (0x00007fb7bc49e000)
+	libgstbase-1.0.so.0 => /usr/local/lib/libgstbase-1.0.so.0 (0x00007fb7bc067000)
+	libgstreamer-1.0.so.0 => /usr/local/lib/libgstreamer-1.0.so.0 (0x00007fb7bbf3d000)
+	libgstpbutils-1.0.so.0 => /usr/local/lib/libgstpbutils-1.0.so.0 (0x00007fb7bc461000)
+	libgstaudio-1.0.so.0 => /usr/local/lib/libgstaudio-1.0.so.0 (0x00007fb7bbed5000)
+	libgsttranscoder-1.0.so.0 => /usr/local/lib/libgsttranscoder-1.0.so.0 (0x00007fb7bc452000)
+	libgsttag-1.0.so.0 => /usr/local/lib/libgsttag-1.0.so.0 (0x00007fb7bbe9c000)
+	libgstvideo-1.0.so.0 => /usr/local/lib/libgstvideo-1.0.so.0 (0x00007fb7bbdf7000)
+	libgstgl-1.0.so.0 => /usr/local/lib/libgstgl-1.0.so.0 (0x00007fb7bbd7d000)
+	libgstfft-1.0.so.0 => /usr/local/lib/libgstfft-1.0.so.0 (0x00007fb7bc448000)
+	libopenjp2.so.7 => /usr/local/lib/libopenjp2.so.7 (0x00007fb7bba00000)
+	libwebpdemux.so.2 => not found
+	libwebp.so.7 => not found
+	libavif.so.15 => /usr/local/lib/libavif.so.15 (0x00007fb7bbd60000)
+	libenchant-2.so.2 => /usr/local/lib/libenchant-2.so.2 (0x00007fb7bbd54000)
+	libsecret-1.so.0 => /usr/local/lib/libsecret-1.so.0 (0x00007fb7bbcfc000)
+	libtasn1.so.6 => /usr/local/lib/libtasn1.so.6 (0x00007fb7bb600000)
+	libXrender.so.1 => /usr/local/lib/libXrender.so.1 (0x00007fb7bb200000)
+	libXt.so.6 => /usr/local/lib/libXt.so.6 (0x00007fb7bbc9f000)
+	libwayland-server.so.0 => /usr/local/lib/libwayland-server.so.0 (0x00007fb7bbc8b000)
+	libseccomp.so.2 => /usr/local/lib/libseccomp.so.2 (0x00007fb7bbc71000)
+	libgbm.so.1 => /usr/local/lib/libgbm.so.1 (0x00007fb7bbc63000)
+	libdrm.so.2 => /usr/local/lib/libdrm.so.2 (0x00007fb7bbc4c000)
+	libstdc++.so.6 => /usr/lib/libstdc++.so.6 (0x00007fb7baf08000)
+	libpangoft2-1.0.so.0 => /usr/local/lib/libpangoft2-1.0.so.0 (0x00007fb7bb9e9000)
+	libatk-bridge-2.0.so.0 => /usr/local/lib/libatk-bridge-2.0.so.0 (0x00007fb7bb9af000)
+	libpsl.so.5 => /usr/local/lib/libpsl.so.5 (0x00007fb7bb99c000)
+	libnghttp2.so.14 => /usr/local/lib/libnghttp2.so.14 (0x00007fb7bb976000)
+	libexpat.so.1 => /usr/local/lib/libexpat.so.1 (0x00007fb7bb953000)
+	libpthread.so.0 => /lib/libpthread.so.0 (0x00007fb7bb94e000)
+	libXau.so.6 => /usr/local/lib/libXau.so.6 (0x00007fb7bb949000)
+	libXdmcp.so.6 => /usr/local/lib/libXdmcp.so.6 (0x00007fb7bb941000)
+	libbz2.so.1.0 => /usr/local/lib/libbz2.so.1.0 (0x00007fb7bb933000)
+	libgraphite2.so.3 => /usr/local/lib/libgraphite2.so.3 (0x00007fb7bb916000)
+	liblzma.so.5 => /usr/local/lib/liblzma.so.5 (0x00007fb7bb8ed000)
+	libGL.so.1 => /usr/local/lib/libGL.so.1 (0x00007fb7bb888000)
+	libEGL.so.1 => /usr/local/lib/libEGL.so.1 (0x00007fb7bb851000)
+	libgudev-1.0.so.0 => /usr/local/lib/libgudev-1.0.so.0 (0x00007fb7bb846000)
+	libaom.so.3 => /usr/local/lib/libaom.so.3 (0x00007fb7ba795000)
+	libaspell.so.15 => /usr/local/lib/libaspell.so.15 (0x00007fb7bb577000)
+	libSM.so.6 => /usr/local/lib/libSM.so.6 (0x00007fb7bb83a000)
+	libuuid.so.1 => /lib/libuuid.so.1 (0x00007fb7bb831000)
+	libICE.so.6 => /usr/local/lib/libICE.so.6 (0x00007fb7bb817000)
+	libatspi.so.0 => /usr/local/lib/libatspi.so.0 (0x00007fb7bb540000)
+	libdbus-1.so.3 => /usr/local/lib/libdbus-1.so.3 (0x00007fb7bb4fb000)
+	libunistring.so.2 => /usr/local/lib/libunistring.so.2 (0x00007fb7ba400000)
+	libidn2.so.0 => /usr/local/lib/libidn2.so.0 (0x00007fb7ba000000)
+	libglapi.so.0 => /usr/local/lib/libglapi.so.0 (0x00007fb7bb4c1000)
+	libxcb-glx.so.0 => /usr/local/lib/libxcb-glx.so.0 (0x00007fb7bb4a7000)
+	libxcb-dri2.so.0 => /usr/local/lib/libxcb-dri2.so.0 (0x00007fb7bb4a1000)
+	libXxf86vm.so.1 => /usr/local/lib/libXxf86vm.so.1 (0x00007fb7b9c00000)
+	libxshmfence.so.1 => /usr/local/lib/libxshmfence.so.1 (0x00007fb7b9800000)
+	libxcb-dri3.so.0 => /usr/local/lib/libxcb-dri3.so.0 (0x00007fb7bb49b000)
+	libxcb-present.so.0 => /usr/local/lib/libxcb-present.so.0 (0x00007fb7bb496000)
+	libxcb-sync.so.1 => /usr/local/lib/libxcb-sync.so.1 (0x00007fb7bb48d000)
+	libxcb-xfixes.so.0 => /usr/local/lib/libxcb-xfixes.so.0 (0x00007fb7bb484000)
+	libxcb-randr.so.0 => /usr/local/lib/libxcb-randr.so.0 (0x00007fb7bb472000)
+	libudev.so.0 => /usr/local/lib/libudev.so.0 (0x00007fb7b9400000)
+	libelogind.so.0 => /usr/local/lib/libelogind.so.0 (0x00007fb7ba378000)
+	libncursesw.so.6 => /usr/local/lib/libncursesw.so.6 (0x00007fb7bb41d000)
+	libcap.so.2 => /usr/local/lib/libcap.so.2 (0x00007fb7b9000000)
+/usr/local/bin/d-secure-app: error while loading shared libraries: libwebpdemux.so.2: cannot open shared object file: No such file or directory

@@ -1,0 +1,25 @@
+Sandboxing disabled by user.
+qt.webenginecontext: 
+
+GL Type: disabled
+Surface Type: OpenGL
+Surface Profile: CompatibilityProfile
+Surface Version: 4.6
+QSG RHI Backend: OpenGL
+Using Supported QSG Backend: yes
+Using Software Dynamic GL: no
+Using Multithreaded OpenGL: yes
+
+Init Parameters:
+  *  application-name react_launcher.py 
+  *  browser-subprocess-path /usr/lib/qt6/libexec/QtWebEngineProcess 
+  *  disable-dev-shm-usage  
+  *  disable-features ConsolidatedMovementXY,InstalledApp,BackgroundFetch,WebOTP,WebPayments,WebUSB,PictureInPicture 
+  *  disable-gpu  
+  *  disable-speech-api  
+  *  enable-features NetworkServiceInProcess,TracingServiceInProcess 
+  *  enable-threaded-compositing  
+  *  in-process-gpu  
+  *  no-sandbox  
+  *  use-gl disabled 
+

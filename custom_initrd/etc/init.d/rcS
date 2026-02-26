@@ -1,0 +1,19 @@
+#!/bin/sh
+# Start splash instantly
+/sbin/tiny_splash > /dev/null 2>&1 &
+setterm -cursor off > /dev/null 2>&1
+
+[ -f /proc/cmdline ] || /bin/mount /proc
+/bin/mount -o remount,rw /
+/bin/mount -a
+/bin/mount -t sysfs sysfs /sys
+
+# Run system config (loads extensions)
+/etc/init.d/tc-config > /dev/ttyS0 2>&1
+
+# Start DBus system bus
+if [ -f /usr/local/etc/init.d/dbus ]; then
+    /usr/local/etc/init.d/dbus start > /dev/ttyS0 2>&1
+fi
+
+echo "[SYSTEM] rcS FINISHED. Starting X..." > /dev/ttyS0

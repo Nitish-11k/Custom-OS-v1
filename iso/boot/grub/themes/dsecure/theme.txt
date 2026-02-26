@@ -1,0 +1,79 @@
+# D-SecureOS High-Fidelity GRUB Theme
+
+# Global Property
+title-text: ""
+desktop-image: "background.png"
+desktop-color: "#0a192f"
+terminal-font: "DejaVu Sans Regular 16"
+terminal-box: "terminal_box_*.png"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
+# Title "CUSTOM OS" (Centered, Large)
++ label {
+    left = 0
+    top = 10%
+    width = 100%
+    align = "center"
+    text = "D-SECURE BOOT MENU" 
+    color = "#000000"
+    font = "DejaVu Sans Bold 28"
+}
+
+# Boot Menu (Centered Box)
++ boot_menu {
+    left = 25%
+    top = 18%
+    width = 50%
+    height = 20%
+    
+    item_font = "DejaVu Sans Regular 16"
+    item_color = "#000000"          # Black for better visibility
+    selected_item_color = "#ffffff" # White on darker blue bg
+    
+    item_height = 30
+    item_spacing = 5
+    item_padding = 10
+    
+    # Icons/Pixmaps
+    selected_item_pixmap_style = "select_*.png"
+    menu_pixmap_style = "menu_box_*.png"
+}
+
+# Navigation Hint (Bottom)
++ label {
+    left = 0
+    top = 80%
+    width = 100%
+    align = "center"
+    text = "Use ↑ ↓ to navigate, Enter to select"
+    color = "#000000"
+    font = "DejaVu Sans Regular 14"
+}
+
+# Progress Bar (Bottom, Neon)
++ progress_bar {
+    id = "__timeout__"
+    left = 15%
+    top = 85%
+    width = 70%
+    height = 10
+    align = "center"
+    text_color = "#ffffff" # Usually not shown/needed if simple bar
+    bar_style = "progress_bar_*.png"
+    highlight_style = "progress_highlight_*.png"
+}
+
+# Footer Label
++ label {
+    left = 0
+    top = 92%
+    width = 100%
+    align = "center"
+    text = "Booting D-SecureOS..."
+    color = "#2158acff" # Neon Cyan
+    font = "Unifont Regular 14"
+}
